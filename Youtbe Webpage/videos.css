@@ -1,0 +1,58 @@
+.video-link{
+    width: 300px;
+    font-weight: bold;
+    color: black;
+}
+.video-link,.channel-link {
+  text-decoration: none; /* Removes underline from links */
+}
+.channel-logo {
+  width: 45px;
+  border-radius: 50%; /* Makes the channel logo circular */
+}
+.video-info {
+  margin-left: 10px;
+}
+.video-info p {
+  margin: 0;
+}
+
+.video-title{
+  margin-top: 2px;
+}
+.video-info-grid {
+  font-family: 'Roboto', sans-serif;
+  display: grid; /* Turns the container into a grid */
+  grid-template-columns: 50px 1fr; /* 50px for the channel logo, 1fr for the rest */
+}
+
+.thumbnail{
+  width: 100%;
+  border-radius: 10px; /* Rounded corners for the thumbnail */
+  margin-bottom: 14px;
+}
+
+.channel-link, .views {
+  color: rgb(102, 102, 102);
+  font-size: 14px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px; /* combines column-gap and row-gap */
+}
+
+.video-thumbnail-container {
+  position: relative; /* Allows absolute positioning of children */
+}
+
+.video-time{
+  position: absolute;
+  bottom: 25px;
+  right: 5px;
+  background-color: rgba(0, 0, 0, 0.7); /* semi-transparent black */
+  color: white;
+  padding: 2px 5px; /* Padding for better appearance */
+  border-radius: 5px; /* Rounded corners */
+}

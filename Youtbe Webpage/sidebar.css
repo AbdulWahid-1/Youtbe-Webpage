@@ -1,0 +1,31 @@
+.sidebar{
+  position: fixed; /* Keeps the sidebar fixed */
+  left: 0; /* Positions the sidebar at the left */
+  bottom: 0; /* Positions the sidebar at the bottom */
+  width: 90px; /* Sets the width of the sidebar */
+  top: 60px; /* Positions the sidebar at the top */
+  background-color: rgb(255, 255, 255); /* Sets the background color */
+  padding: 5px; /* Adds padding inside the sidebar */
+
+}
+
+.sidebar-link {
+  margin-top: 30px;
+  display: flex; /* Turns the link into a flex container */
+  flex-direction: column; /* Stacks the icon and text vertically */
+  align-items: center; /* Centers the items horizontally */
+  height: 80px; /* Sets the height of the link */
+}
+.sidebar-link:hover {
+  background-color: rgb(249, 248, 248); /* Changes background on hover */
+}
+.sidebar-link img {
+  height: 30px; /* Sets the height of the icon */
+}
+.sidebar-link span {
+  font-size: 12px; /* Sets the font size for the text */
+  color: rgb(49, 49, 49); /* Sets the text color */
+  margin-top: 15px; /* Adds space between icon and text */
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold; /* Makes the text bold */
+}

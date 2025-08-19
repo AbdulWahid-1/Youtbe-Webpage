@@ -1,0 +1,168 @@
+.logo {
+  width: 100px;
+  height: 25px;
+}
+.header{
+  z-index: 100;/* Ensures the header is above other elements */
+  height: 60px;
+  display: flex; /* Turns the header into a flex container */
+  flex-direction: row; /* Aligns items in a row */
+  justify-content: space-between; /* Aligns items to the edges */
+  position: fixed; /* Keeps the header at the top */
+  top: 0; /* Positions the header at the top */
+  left: 0; /* Positions the header at the left */ 
+  right: 0; /* Positions the header at the right */
+
+  background-color: white; /* Sets the background color */
+  border-bottom-width: 1px; /* Adds a bottom border */
+  border-bottom-style: solid; /* Sets the border style */
+  border-bottom-color: #dddddd; /* Sets the border color */
+}
+.left-section{
+  width: 200px;
+  display: flex; /* Turns the container into a flex container */
+  align-items: center; /* Vertically centers the items */
+}
+.menu {
+  width: 60px;
+  height: 30px;
+  margin-left: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.middle-section{
+  display: flex;
+  flex: 1; /* Takes up the remaining space */
+  margin-left: 70px;
+  margin-right: 35px;
+  max-width: 500px;
+  align-items: center;
+  height: 100%;
+}
+.search-bar{
+  align-items: center;
+  flex :1;
+  height: 40px;
+  font-size: 16px;
+  padding-left: 10px; /* Adds padding inside the input */
+  border: 1px solid #ccc; /* Adds a border */
+  border-radius: 2px; /* Makes the input rounded */
+  box-shadow: 0 1px 3px rgba(229, 227, 227, 0.1); /* Adds a subtle shadow */
+  width: 0; /* Allows the input to grow with flex */
+  transition: width 0.3s ease; /* Smooth transition for width change */
+}
+.search-bar::placeholder{
+  font-family: Roboto, Arial;
+  font-size: 16px;
+}
+.search-icon, .mic-icon {
+  display: flex; /* Turns the icon into a flex container */
+  justify-content: center; /* Centers the icon horizontally */
+}
+.search-icon:hover .tooltip, .mic-icon:hover .tooltip , .upload-button:hover .tooltip, .apps-button:hover .tooltip, .notifications-button:hover .tooltip, .profile-icon:hover .tooltip {
+  opacity: 1; /* Makes the tooltip visible on hover */
+  transition: opacity 0.3s ease; /* Smooth transition for visibility */
+}
+.search-icon{
+  position :relative; /* Allows absolute positioning of children */
+  height: 44px;
+  cursor: pointer;
+}
+.search-icon .tooltip, .mic-icon .tooltip, .upload-button .tooltip, .apps-button .tooltip, .notifications-button .tooltip, .profile-icon .tooltip {
+  position: absolute;
+  background-color: #7d7d7d; /* Dark background for the tooltip */
+  color: white; /* White text color */
+  padding-top: 4px; /* Padding for better appearance */
+  padding-bottom: 4px; /* Padding for better appearance */
+  padding-left: 8px; /* Padding for better appearance */
+  padding-right: 8px; /* Padding for better appearance */
+  border-radius: 4px; /* Rounded corners for the tooltip */
+  font-size: 14px; /* Font size for the tooltip */
+  top: 50px; /* Positions the tooltip below the icon */
+  right: -5px; /* Centers the tooltip horizontally */
+  opacity: 0; /* Makes the tooltip visible */
+  pointer-events: none; /* Prevents the tooltip from blocking clicks */
+  white-space: nowrap; /* Prevents text from wrapping */
+}
+.mic-icon {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); /* subtle shadow */
+  width: 45px;
+  height: 45px;
+  margin-left: 20px;
+  cursor: pointer;
+  border-radius: 50%; /* Makes the microphone icon circular */
+}
+.right-section{
+  width: 300px;
+  margin-right: 20px;
+  display: flex;
+  justify-content: space-between; /* Aligns items to the edges */
+  flex-shrink: 0; /* Prevents shrinking */
+  align-items: center; /* Vertically centers the items */
+}
+.upload-button,.apps-button,.notifications-button,.profile-icon {
+  width: 60px;
+  height: 45px;
+  cursor: pointer;
+  background-color: none;
+  margin-top: 1px;
+  margin-right: 10px; 
+}
+/* Fix tooltip position for mic, upload, and apps buttons */
+.search-icon,
+.mic-icon,
+.upload-button,
+.apps-button {
+  position: relative; /* anchor tooltip to button itself */
+}
+
+
+/* Make all icon buttons white background + shadow */
+.upload-button,
+.apps-button,
+.notifications-button,
+.profile-icon,
+.mic-icon {
+  background-color: white;
+  border: none;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.notifications-container {
+  position: relative; /* Allows absolute positioning of children */
+}
+.notifications-count {
+  position: absolute;
+  top: -2px; /* Adjusts the position above the button */
+  right: 15px; /* Adjusts the position to the right of the button */
+  background-color: rgb(195, 9, 9); /* Background color for the count */
+  color: white; /* Text color for the count */
+  border-radius: 50%; /* Makes the count circular */
+  padding-right: 8px; /* Padding for better appearance */
+  padding-left: 8px; /* Padding for better appearance */
+  padding-top: 2px; /* Padding for better appearance */
+  padding-bottom: 2px; /* Padding for better appearance */
+  font-weight: bold; /* Makes the count bold */
+  font-family: 'Roboto', sans-serif; /* Font family for the count */
+  font-size: 16px; /* Font size for the count */
+
+
+}
+/* Profile image inside button */
+.profile-icon img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: white; /* fills transparent parts with white */
+}
+.profile-icon{
+  width: 50px;
+  border-radius: 50%; /* Makes the profile icon circular */
+
+}
+
+
